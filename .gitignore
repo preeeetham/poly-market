@@ -1,0 +1,88 @@
+# Dependencies
+node_modules/
+target/
+.anchor/
+**/node_modules/
+**/target/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.tmp
+
+# Build artifacts
+dist/
+build/
+*.wasm
+*.so
+*.d
+*.rlib
+Cargo.lock
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+
+# Wallet keypairs and sensitive keys (NEVER COMMIT!)
+keypairs/*.json
+*.json
+!package.json
+!tsconfig.json
+!tsconfig.*.json
+!**/package.json
+!**/tsconfig.json
+!backend/idl/*.json
+target/deploy/*.json
+*.key
+*.pem
+
+# Rust
+**/target/
+Cargo.lock
+
+# TypeScript
+*.tsbuildinfo
+
+# Bun
+bun.lockb
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# Deployment artifacts
+deploy/
+*.so
